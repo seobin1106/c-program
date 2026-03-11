@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main(void) {
+    printf("Name          : 박서빈\n");
+    printf("Student ID    : 202610551\n");
+    printf("Major         : AI 빅데이터\n");
+    printf("Determination : C 언어를 열심히 배우겠습니다!");
+    return 0;
+}
